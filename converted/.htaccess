@@ -1,0 +1,4 @@
+# Solo permitir acceso a archivos estáticos
+<FilesMatch ".*\.(php|php3|php4|php5|phtml|pl|py|exe|sh|cgi)$">
+    Require all denied
+</FilesMatch>

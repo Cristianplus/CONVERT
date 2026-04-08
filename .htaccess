@@ -1,0 +1,17 @@
+# DocConvert — Apache config (compatible AppServ)
+Options -Indexes
+
+# Aumentar límites de subida
+php_value upload_max_filesize 20M
+php_value post_max_size 22M
+php_value max_execution_time 120
+php_value memory_limit 256M
+
+# Permitir PHP en raíz, bloquear en subdirectorios
+<FilesMatch "uploads/.*\.(php|php3|php4|php5|phtml|pl|py|exe|sh|cgi)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "converted/.*\.(php|php3|php4|php5|phtml|pl|py|exe|sh|cgi)$">
+    Require all denied
+</FilesMatch>
